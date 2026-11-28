@@ -120,7 +120,7 @@ sendTo('wbec.0', 'setPowerTarget', { id: 0, powerTarget: 3600 });
     ### **WORK IN PROGRESS**
 -->
 
-### **WORK IN PROGRESS**
+### 0.5.1 (2026-11-28)
 * [FIX] Use plain strings for `validatorErrorText` in the admin settings, translations moved to `admin/i18n`
 
 ### 0.5.0 (2026-11-28)
