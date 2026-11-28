@@ -26,7 +26,7 @@ Many thanks for providing this excellent controller and for the support! More in
 - A wbec controller connected to one or more Heidelberg Energy Control wallboxes, reachable
   via HTTP on the local network
 - Node.js >= 22
-- js-controller >= 5.0.19, admin >= 7.4.10
+- js-controller >= 6.0.11, admin >= 7.6.20
 
 ## Configuration
 
@@ -122,6 +122,8 @@ sendTo('wbec.0', 'setPowerTarget', { id: 0, powerTarget: 3600 });
 
 ### **WORK IN PROGRESS**
 * [TASK] Harmonize project structure, tooling and tests
+* [TASK] Require js-controller >= 6.0.11 and admin >= 7.6.20
+* [TASK] Test on Node.js 22.x, 24.x and 26.x, publish to npm via trusted publishing and update the Dependabot configuration
 * [TASK] Sanitize object ids to void object ids with invalid characters 
 * [TASK] Add validation for interval or timeout times
 * [TASK] Bump node version for tests
