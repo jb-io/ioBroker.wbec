@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "wbec",
-    "version": "0.4.6",
+    "version": "0.5.0",
     "news": {
+      "0.5.0": {
+        "en": "[TASK] Harmonize project structure, tooling and tests\n[TASK] Require js-controller >= 6.0.11 and admin >= 7.6.20\n[TASK] Test on Node.js 22.x, 24.x and 26.x, publish to npm via trusted publishing and update the Dependabot configuration\n[TASK] Sanitize object ids to void object ids with invalid characters \n[TASK] Add validation for interval or timeout times\n[TASK] Bump node version for tests",
+        "de": "[TASK] Projektstruktur, Tools und Tests harmonisieren\n[TASK] JS-Controller >= 6.0.11 und Admin >= 7.6.20\n[TASK] Testen Sie auf Node.js 22.x, 24.x und 26.x, veröffentlichen Sie auf NPM und aktualisieren Sie Dependabot\n[TASK] Objektkennungen mit ungültigen Zeichen löschen \n[TASK] Prüfen Sie Intervall- oder Timeout-Zeiten\n[TASK] Bump-Node-Version für Tests",
+        "ru": "[TASK] Согласование структуры проекта, инструментов и тестов\n[TASK] Требуется js-контроллер >= 6.0.11 и администратор >= 7.6.20\n[TASK] Протестируйте Node.js 22.x, 24.x и 26.x, опубликуйте в npm с помощью доверенной публикации и обновите конфигурацию Dependabot\n[TASK] Дезинфицируйте идентификаторы объектов, чтобы удалить идентификаторы объектов с недопустимыми символами \n[TASK] Добавить проверку интервала или времени ожидания\n[TASK] Версия узла Bump для тестов",
+        "pt": "[TASK] Harmonize projetos, ferramentas e testes\n[TASK] Exigir js-controller >= 6.0.11 e admin >= 7.6.20\n[TASK] Teste no Node.js 22.x, 24.x e 26.x, publique no npm via Trusted Publishing e atualize o Dependabot\n[TASK] Limpe IDs de objetos com caracteres inválidos \n[TASK] Adicionar validação de intervalos\n[TASK] Versão Bump Node para testes",
+        "nl": "[TASK] De projectstructuur, tools en tests harmoniseren\n[TASK] Vereist een js-controller >= 6.0.11 en admin >= 7.6.20\n[TASK] Test op Node.js 22.x, 24.x en 26.x, publiceer naar npm via Trusted Publishing en werk de Dependabot-configuratie bij\n[TASK] Object-ID's opschonen om object-ID's met ongeldige tekens ongeldig te maken \n[TASK] Validatie toevoegen voor interval- of time-outtijden\n[TASK] Bump node-versie voor tests",
+        "fr": "[TASK] Harmoniser le projet, l'outillage et les tests\n[TASK] Exige js-Controller version 6.0.11 et admin version 7.6.20\n[TASK] Testez Node.js 22.x, 24.x et 26.x, publiez sur npm via Trusted Publishing et mettez à jour la configuration Dependabot\n[TASK] Désinfecter les identifiants contenant des caractères non valides \n[TASK] Validation des intervalles ou des délais\n[TASK] Version Bump Node pour tests",
+        "it": "[TASK] Armonizzare struttura, strumenti e test\n[TASK] Richiede js-controller >= 6.0.11 e admin >= 7.6.20\n[TASK] Test su Node.js 22.x, 24.x e 26.x, pubblica su npm tramite Trusted Publishing e aggiorna la configurazione Dependabot\n[TASK] Ripulire gli ID oggetto con caratteri non validi \n[TASK] Aggiungere la convalida per intervalli o timeout\n[TASK] Versione bump node per test",
+        "es": "[TASK] Armonizar la estructura, herramientas y pruebas del proyecto\n[TASK] Necesita js-controller >= 6.0.11 y admin >= 7.6.20\n[TASK] Probar en Node.js 22.x, 24.x y 26.x, publicar en npm mediante Trusted Publishing y actualizar la configuración del Dependabot\n[TASK] Desinfectar los ID de objetos para anular los ID con caracteres no válidos \n[TASK] Añadir validación para intervalos o tiempos de espera\n[TASK] Versión bump node para pruebas",
+        "pl": "[TASK] Zharmonizuj strukturę projektu, oprzyrządowanie i testy\n[TASK] Wymagaj js-controller >= 6.0.11 i admin >= 7.6.20\n[TASK] Przetestuj na Node.js 22.x, 24.x i 26.x, opublikuj do npm poprzez zaufane publikowanie i zaktualizuj konfigurację Dependabot\n[TASK] Zanieść identyfikatory obiektów, aby unieważnić identyfikatory obiektów z nieprawidłowymi znakami \n[TASK] Dodawanie walidacji czasów interwału lub limitu czasu\n[TASK] Wersja węzła Bump do testów",
+        "uk": "[TASK] Гармонізувати структуру проекту, інструменти та тести\n[TASK] Потрібен js-контролер >= 6.0.11 і адміністратор> = 7.6.20\n[TASK] Тест на Node.js 22.x, 24.x та 26.x, публікуйте в npm через довірену публікацію та оновіть конфігурацію Dependabot\n[TASK] Очистіть ідентифікатори об'єктів, щоб анулювати ідентифікатори об'єктів з недійсними символами \n[TASK] Додати перевірку для інтервалу або часу тайм-ауту\n[TASK] Версія вузла Bump для тестів",
+        "zh-cn": "[TASK] 协调项目结构、工具和测试\n[TASK] 需要 js-controller >= 6.0.11 和管理员 >= 7.6.20\n[TASK] 在 Node.js 22.x、24.x 和 26.x 上测试，通过可信发布到 npm 并更新 Dependabot 配置\n[TASK] 清理对象 ID 以使包含无效字符的对象 ID 无效 \n[TASK] 添加间隔或超时时间的验证\n[TASK] 用于测试的 Bump 节点版本"
+      },
       "0.4.6": {
         "en": "[FEATURE] Add separate boolean states vehiclePlugged, vehicleChargingRequest, chargingAllowed defined by chgStat \n[FEATURE] Add further writable states: standby, remLock, wdTmOut, curLimFs",
         "de": "(STÖHNT) Fügen Sie separate booleanische Staaten Fahrzeug empfohlen, FahrzeugChargingRequest, Aufladen Erlaubt durch chgStat\n(STÖHNT) Weitere schreibbare Zustände hinzufügen: Standby, remLock, wdTmOut, curLimFs",
@@ -80,19 +93,6 @@
         "pl": "[BUGFIX] Aktualizacja wersji węzła dla github workflows\n[REFACTOR] Napraw eslint i zastosuj sugestie",
         "uk": "[BUGFIX] Оновлення версії вузла для github робочих процесів\n[REFACTOR] Виправлення eslint і застосування пропозицій",
         "zh-cn": "[BUGFIX] Github工作流程更新节点版本\n[反 修复 Eslint 并应用建议"
-      },
-      "0.4.0": {
-        "en": "[REFACTOR] Fix various issues reported from adapter checker\n[FEATURE] Assert all timers are reset onUnload adapter",
-        "de": "(REFACTOR) Beheben Sie verschiedene Probleme von Adapter Checker gemeldet\n(STÖHNT) Assert alle Timer auf Unload-Adapter zurücksetzen",
-        "ru": "[Рефактор] Исправьте различные проблемы, сообщенные из проверочной\n[ФИАТУРА] Утвердить все таймеры сброс на Unload адаптер",
-        "pt": "[REFACTOR] Corrigir vários problemas relatados do verificador do adaptador\n[FEATURE] Assert todos os temporizadores são redefinidos no adaptador de descarga",
-        "nl": "[REFACTOR] Repareer verschillende problemen gemeld van adapter checker\n[FEATURE] Alle timers worden gereset opUnload-adapter",
-        "fr": "[REFACTEUR] Correction de divers problèmes signalés par le vérificateur d'adaptateur\n[FÉATURE] Assister tous les minuteurs sont réinitialisés surUnload adaptateur",
-        "it": "[REFACTOR] Risolvere vari problemi segnalati dall'adattatore checker\n[FEATURE] Assert tutti i timer sono resettati sull'adattatore di scarico",
-        "es": "[REFACTOR] Arreglar diversos problemas reportados desde el control de adaptador\n[FEATURA] Assert all timers are reset onUnload adapter",
-        "pl": "[REFACTOR] Poprawia różne problemy zgłaszane z sprawdzania adaptera\n[FEATURE] Asert wszystkie timery są resetowane na adapter Unload",
-        "uk": "[REFACTOR] Виправлення різних питань, що повідомляються від перевірки адаптера\n[Життя] Вставити всі таймери скидання на адаптері",
-        "zh-cn": "[反 解决适配器检查器报告的各种问题\n[颤 将所有计时器重置在 Unload 适配器上"
       }
     },
     "titleLang": {
