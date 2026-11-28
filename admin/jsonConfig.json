@@ -61,19 +61,7 @@
                     },
                     "min": 16,
                     "max": 2147483647,
-                    "validatorErrorText": {
-                        "en": "Request interval validation error",
-                        "de": "Validierungsfehler beim Abfrageintervall",
-                        "ru": "Ошибка проверки интервала запроса",
-                        "pt": "Erro de validação de intervalo de solicitação",
-                        "nl": "Validatiefout aanvraaginterval",
-                        "fr": "Erreur de validation de l'intervalle de demande",
-                        "it": "Errore di convalida dell'intervallo di richiesta",
-                        "es": "Error de validación de intervalo de solicitud",
-                        "pl": "Błąd walidacji interwału zapytania",
-                        "uk": "Помилка перевірки інтервалу запиту",
-                        "zh-cn": "请求间隔验证错误"
-                    }
+                    "validatorErrorText": "Request interval validation error"
                 },
                 "requestTimeout": {
                     "xs": 12,
@@ -98,19 +86,7 @@
                     "min": 16,
                     "max": 2147483647,
                     "validator": "data.requestTimeout < data.requestInterval",
-                    "validatorErrorText": {
-                        "en": "Request timeout validation error",
-                        "de": "Validierungsfehler bei Anfragezeitüberschreitung",
-                        "ru": "Ошибка проверки тайм-аута запроса",
-                        "pt": "Erro de validação de tempo limite de solicitação",
-                        "nl": "Validatiefout aanvraag time-out",
-                        "fr": "Erreur de validation du délai de demande",
-                        "it": "Errore di convalida del timeout della richiesta",
-                        "es": "Error de validación de tiempo de espera de solicitud",
-                        "pl": "Błąd walidacji limitu czasu żądania",
-                        "uk": "Помилка перевірки часу очікування запиту",
-                        "zh-cn": "请求超时验证错误"
-                    }
+                    "validatorErrorText": "Request timeout validation error"
                 },
                 "maxRequestInterval": {
                     "xs": 12,
@@ -135,19 +111,7 @@
                     "min": 16,
                     "max": 2147483647,
                     "validator": "data.maxRequestInterval < data.requestInterval",
-                    "validatorErrorText": {
-                        "en": "Max request interval validation error",
-                        "de": "Validierungsfehler beim maximalen Abfrageintervall",
-                        "ru": "Ошибка проверки максимального интервала запроса",
-                        "pt": "Erro de validação de intervalo máximo de solicitação",
-                        "nl": "Validatiefout maximaal aanvraaginterval",
-                        "fr": "Erreur de validation de l'intervalle de demande maximal",
-                        "it": "Errore di convalida dell'intervallo massimo di richiesta",
-                        "es": "Error de validación de intervalo máximo de solicitud",
-                        "pl": "Błąd walidacji maksymalnego interwału zapytania",
-                        "uk": "Помилка перевірки максимального інтервалу запиту",
-                        "zh-cn": "最大请求间隔验证错误"
-                    }
+                    "validatorErrorText": "Max request interval validation error"
                 }
             }
         },

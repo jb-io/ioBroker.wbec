@@ -119,6 +119,10 @@ sendTo('wbec.0', 'setPowerTarget', { id: 0, powerTarget: 3600 });
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+* [FIX] Use plain strings for `validatorErrorText` in the admin settings, translations moved to `admin/i18n`
+
 ### 0.5.0 (2026-11-28)
 * [TASK] Harmonize project structure, tooling and tests
 * [TASK] Require js-controller >= 6.0.11 and admin >= 7.6.20

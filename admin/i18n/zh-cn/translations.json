@@ -1,0 +1,5 @@
+{
+    "Request interval validation error": "请求间隔验证错误",
+    "Request timeout validation error": "请求超时验证错误",
+    "Max request interval validation error": "最大请求间隔验证错误"
+}

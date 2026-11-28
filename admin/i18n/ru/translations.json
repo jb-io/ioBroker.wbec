@@ -1,0 +1,5 @@
+{
+    "Request interval validation error": "Ошибка проверки интервала запроса",
+    "Request timeout validation error": "Ошибка проверки тайм-аута запроса",
+    "Max request interval validation error": "Ошибка проверки максимального интервала запроса"
+}

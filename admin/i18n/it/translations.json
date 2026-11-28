@@ -1,0 +1,5 @@
+{
+    "Request interval validation error": "Errore di convalida dell'intervallo di richiesta",
+    "Request timeout validation error": "Errore di convalida del timeout della richiesta",
+    "Max request interval validation error": "Errore di convalida dell'intervallo massimo di richiesta"
+}

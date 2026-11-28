@@ -1,0 +1,5 @@
+{
+    "Request interval validation error": "Validatiefout aanvraaginterval",
+    "Request timeout validation error": "Validatiefout aanvraag time-out",
+    "Max request interval validation error": "Validatiefout maximaal aanvraaginterval"
+}
