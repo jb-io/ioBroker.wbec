@@ -13,39 +13,89 @@
 
 ## wbec adapter for ioBroker
 
-Integration of Heidelberg WallBox Energy Control ESP8266
+Integration of the [wbec](https://github.com/steff393/wbec) controller (ESP8266) for Heidelberg
+Wallbox Energy Control. The adapter polls the controller at a configurable interval and
+provides writable states, e.g. for the charging current and for PV surplus charging.
 
-## Description
+The wbec controller is developed by Stefan Ferstl ([steff393](https://github.com/steff393/wbec)).
+Many thanks for providing this excellent controller and for the support! More information:
+[wbec website](https://steff393.github.io/wbec-site/).
 
-The **ioBroker WBEC Adapter** allows you to regularly monitor and control the state of your WBEC Controller. This adapter provides the capability to query the controller at a configurable interval and to interact with certain important states. For example, you can monitor charging power and directly adjust the configuration for PV surplus charging.
+## Requirements
 
-## Features
+- A wbec controller connected to one or more Heidelberg Energy Control wallboxes, reachable
+  via HTTP on the local network
+- Node.js >= 22
+- js-controller >= 5.0.19, admin >= 7.4.10
 
-- **Regular Queries**: The adapter queries the state of the WBEC Controller at an interval you specify, ensuring that you always have up-to-date information on its status.
-- **Writable States**: You can directly adjust certain parameters, such as charging power and the configuration for PV surplus charging, through the ioBroker interface.
+## Configuration
 
-## Manufacturer Information
+### General tab
 
-The WBEC Controller is developed by Stefan Ferstl [steff393](https://github.com/steff393/wbec). Many thanks for providing this excellent controller and for the support!
+#### Host
 
-For more information and technical details, please visit the [Manufacturer’s website](https://steff393.github.io/wbec-site/).
+Host name or IP address of the wbec controller.
+
+#### Request interval
+
+Polling interval in seconds.
+
+#### Request timeout
+
+Timeout of a single HTTP request in milliseconds. Default `5000`.
+
+#### Max request interval
+
+Minimum gap between two requests to the controller in milliseconds (the controller handles
+only one request at a time). Default `5000`.
+
+### Energy control tab
+
+#### Energy meter ID
+
+Optional state of an energy meter (e.g. grid power in watt). Its value is forwarded to the
+controller's PV control (`pv.watt`).
+
+## States
+
+| State | Writable | Description |
+|---|---|---|
+| `info.connection` | – | Controller reachable |
+| `cfg.*` | – | Controller configuration (`/cfg`), recreated on every start |
+| `wbec.*` | – | Firmware version, build date, time, §14a EnWG status |
+| `modbus.state.*` | – | Modbus timing |
+| `rfid.*` | – | RFID status (enabled, release, last card ID) |
+| `pv.mode` | yes | PV charging mode: 0 Disabled, 1 Off, 2 Pv, 3 PvWithMin |
+| `pv.watt` | yes | Power at the grid connection point (W) for PV control |
+| `pv.wbId` | yes | Wallbox controlled by the PV control |
+| `wifi.*` | – | MAC, RSSI, signal, channel |
+| `box<N>.currL1` … `currL3`, `voltL1` … `voltL3`, `power`, `energyP`, `energyI`, `energyC` | – | Measurements of wallbox `N` |
+| `box<N>.chgStat` | – | Charging state (A1 … F) |
+| `box<N>.vehiclePlugged`, `vehicleChargingRequest`, `chargingAllowed` | – | Booleans derived from `chgStat` |
+| `box<N>.currLim` | yes | Current limit (A) |
+| `box<N>.currFs` | yes | Fail-safe current (A) |
+| `box<N>.powerTarget` | yes | Target power (W), converted to a current limit using the available phases and voltage |
+| `box<N>.standby`, `remLock`, `wdTmOut` | yes | Standby, remote lock, watchdog timeout (ms) |
+| `box<N>.chargeLog.<n>.*` | – | Last charging sessions (timestamp, duration, energy, user), if the charge log is enabled on the controller |
 
 ## Messages
 
-### setCurrent
-Sets the current limit for a charging box directly without modifying adapter states.
+### setCurrLim
+
+Sets the current limit for a wallbox directly without modifying adapter states.
 
 **Parameters:**
 - `id`: Box ID (0-15)
 - `currLim`: Current limit in ampere
 
 **Example:**
-```javascript 
-// Set charging current to 16A for box 0 
+```javascript
+// Set charging current to 16A for box 0
 sendTo('wbec.0', 'setCurrLim', { id: 0, currLim: 16 });
 ```
 
 ### setPowerTarget
+
 Sets the current limit depending on phases and voltage to match the target power.
 
 **Parameters:**
@@ -53,21 +103,25 @@ Sets the current limit depending on phases and voltage to match the target power
 - `powerTarget`: Power in watt
 
 **Example:**
-```javascript 
-// Set charging power to 3600W for box 0 
+```javascript
+// Set charging power to 3600W for box 0
 sendTo('wbec.0', 'setPowerTarget', { id: 0, powerTarget: 3600 });
 ```
 
-## Open Tasks
-* Try to reset wbec client on connection error
-* Set Standby to 4 after adapter startup if equals zero
+## Behaviour worth knowing
+
+- Current limits are rounded to 0.1 A; values below 6 A become 0 (no charging), values above
+  16 A are capped at 16 A.
+- Setting `currLim` (state or message) clears `powerTarget`.
 
 ## Changelog
 <!--
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+
 ### **WORK IN PROGRESS**
+* [TASK] Harmonize project structure, tooling and tests
 * [TASK] Sanitize object ids to void object ids with invalid characters 
 * [TASK] Add validation for interval or timeout times
 * [TASK] Bump node version for tests
