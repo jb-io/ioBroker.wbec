@@ -5,6 +5,7 @@
 [![Downloads](https://img.shields.io/npm/dm/iobroker.wbec.svg)](https://www.npmjs.com/package/iobroker.wbec)
 ![Number of Installations](https://iobroker.live/badges/wbec-installed.svg)
 ![Current version in stable repository](https://iobroker.live/badges/wbec-stable.svg)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 [![NPM](https://nodei.co/npm/iobroker.wbec.png?downloads=true)](https://nodei.co/npm/iobroker.wbec/)
 
@@ -131,4 +132,4 @@ sendTo('wbec.0', 'setPowerTarget', { id: 0, powerTarget: 3600 });
 
 ## License
 
-[Licensed under GPLv3](LICENSE) Copyright (c) 2025 jb-io
+[Licensed under GPLv3](LICENSE) Copyright (c) 2024-2026 jb-io
