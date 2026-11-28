@@ -1,0 +1,14 @@
+{
+    "cfgApSsid": "wbec",
+    "cfgCntWb": 1,
+    "cfgMbCycleTime": 3,
+    "cfgStandby": 4,
+    "cfgFailsafeCurrent": 0,
+    "cfgMqttIp": "",
+    "cfgPvActive": 1,
+    "cfgPvCycleTime": 30,
+    "cfgPvPhFactor": 69,
+    "cfgTotalCurrMax": 0,
+    "cfgHwVersion": 15,
+    "cfgChargeLog": 0
+}

@@ -1,0 +1,38 @@
+{
+    "wbec": { "version": "v0.5.0", "bldDate": "2026-01-10", "timeNow": "10:00:00", "enwg14a": 0, "enwgErr": 0 },
+    "box": [
+        {
+            "busId": 1,
+            "version": "1.0",
+            "chgStat": 7,
+            "currL1": 160,
+            "currL2": 158,
+            "currL3": 0,
+            "pcbTemp": 325,
+            "voltL1": 230,
+            "voltL2": 231,
+            "voltL3": 229,
+            "extLock": 1,
+            "power": 7360,
+            "energyP": 12.5,
+            "energyI": 1234.5,
+            "energyC": 12.5,
+            "currMax": 16,
+            "currMin": 6,
+            "logStr": "",
+            "wdTmOut": 15000,
+            "standby": 4,
+            "remLock": 1,
+            "currLim": 160,
+            "currFs": 0,
+            "lmReq": 0,
+            "lmLim": 0,
+            "resCode": "0",
+            "failCnt": 0
+        }
+    ],
+    "modbus": { "state": { "lastTm": 2000, "millis": 123456 } },
+    "rfid": { "enabled": false, "release": true, "lastId": "" },
+    "pv": { "mode": 2, "watt": -3500, "wbId": 0 },
+    "wifi": { "mac": "AA:BB:CC:DD:EE:FF", "rssi": -60, "signal": 80, "channel": 6 }
+}
